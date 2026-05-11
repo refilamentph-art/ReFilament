@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Poppins',sans-serif;
+        }
+
+        .top-quote{
+            background:#1e88e5;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+        .navbar{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 60px;
+            background:white;
+        }
+
+        .logo-container{
+            display:flex;
+            align-items:center;
+            gap:15px;
+        }
+
+        .logo-img{
+            width:65px;
+            height:65px;
+            object-fit:cover;
+            border-radius:12px;
+        }
+
+        .logo-title{
+            font-size:32px;
+            color:#1e88e5;
+            font-family:'Cinzel', serif;
+        }
+
+        .navbar ul{
+            display:flex;
+            list-style:none;
+            gap:25px;
+        }
+
+        .navbar ul li a{
+            text-decoration:none;
+            color:#1e88e5;
+            font-weight:600;
+        }
+
+        .products-section{
+            display:flex;
+            justify-content:center;
+            gap:40px;
+            padding:80px;
+            flex-wrap:wrap;
+        }
+
+        .product-card{
+            background:white;
+            width:400px;
+            padding:30px;
+            border-radius:20px;
+            text-align:center;
+        }
+
+        /* ✅ FIXED IMAGE + BORDER */
+        .product-image{
+            width:100%;
+            height:auto;              /* IMPORTANT: removes forced height */
+            border:4px dashed #1e88e5;
+            border-radius:20px;
+            overflow:hidden;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .product-image img{
+            width:100%;
+            height:auto;             /* IMPORTANT: keeps real proportions */
+            display:block;
+            object-fit:contain;
+        }
+
+        footer{
+            background:#1e88e5;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:50px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="top-quote">
+        “Reduce Waste. Reuse Plastic. ReFilament the World.”
+    </div>
+
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="logo.png" alt="ReFilament Logo" class="logo-img">
+            <h1 class="logo-title">ReFilament</h1>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Return Home</a></li>
+        </ul>
+    </nav>
+
+    <section class="products-section">
+
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="product1.png" alt="Regular Keychain">
+            </div>
+
+            <h2>Regular Keychains</h2>
+
+            <p>
+                Simple, durable, and sustainable. Our regular keychains are 3D printed using eco-friendly filament made from recycled plastic bottles and finished with sturdy silver keyrings.
+            </p>
+
+        </div>
+
+        <div class="product-card">
+
+            <div class="product-image">
+                <img src="product2.png" alt="Premium Keychain">
+            </div>
+
+            <h2>Premium Keychains</h2>
+
+            <p>
+                Made to stand out, our premium keychains feature upgraded 3D-printed designs crafted from recycled plastic bottle filament, paired with adorable decorative keyrings for an extra touch of charm.
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 ReFilament | All Rights Reserved
+    </footer>
+
+</body>
+</html>
